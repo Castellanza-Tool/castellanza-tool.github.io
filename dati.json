@@ -12,8 +12,8 @@
   "notaMappa": "Il disegno sulla mappa è indicativo. Fonte cartografica: OpenStreetMap.",
   "versioneApp": "20261116a",
   "whatsapp": {
-   "id": "cap-2026-11-25-fino-19-dicembre",
-   "testo": "**FINO A SABATO 19 DICEMBRE CAMBIA LA VIABILITÀ ALL’INCROCIO TRA VIA PIAVE, VIA SEMPIONE, CORSO MATTEOTTI E VIA LUIGI POMINI** per i lavori di CAP Holding sulla rete idrica.\n\nDall’incrocio non si può entrare in via Piave. Da via Luigi Pomini si svolta a destra in corso Matteotti o a sinistra in via Sempione. Da corso Matteotti si prosegue verso Busto Arsizio o si svolta a sinistra in via Luigi Pomini. Da via Sempione si prosegue in corso Matteotti o si svolta a destra in via Luigi Pomini. Per Marnate: via per Olgiate Olona oppure via Costalunga, piazza Castegnate e via Piola."
+   "id": "cap-2026-12-09-piave-chiusa",
+   "testo": "**DAL 9 DICEMBRE VIA PIAVE CHIUSA AL TRAFFICO TRA CORSO MATTEOTTI E VIA PIOLA** per i lavori di CAP Holding sul ponte di via Piave. La chiusura durerà fino al 23 dicembre; dal 24 dicembre al 6 gennaio il cantiere si ferma per le feste e la viabilità torna normale. Dal 7 gennaio i lavori riprendono con le stesse chiusure.\n\nResidenti e attività di via Piave possono accedere da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto. Da Marnate per Busto Arsizio e da Legnano per Marnate: viale Lombardia e via Saronnese. Da Busto Arsizio per Marnate: via per Olgiate Olona."
   }
  },
  "tratti": [
@@ -473,6 +473,6 @@
    "testo": "Da lunedì 19 ottobre via Sempione resta chiusa in direzione Legnano a partire dall’intersezione con via Sanguinola. Chi è diretto a Legnano (o agli ingressi autostradali) deve imboccare viale Don Minzoni. Il transito sul Sempione resta consentito in direzione Busto Arsizio ai veicoli provenienti da Castellanza centro.\n\nAi veicoli provenienti da Busto Arsizio e diretti in Valle Olona è obbligatorio svoltare a sinistra alla rotatoria tra via Sempione e via Morelli di Olgiate Olona. Ai veicoli provenienti da Olgiate Olona da via Morelli e diretti a Legnano è obbligatorio girare a sinistra alla rotatoria e poi subito a destra in via Sanguinola. I veicoli provenienti da via per Olgiate Olona e diretti verso via Sempione saranno obbligati a svoltare a destra in via Sempione – direzione Busto Arsizio."
   }
  ],
- "aggiornatoIl": "2026-12-02T11:31:01.000Z",
+ "aggiornatoIl": "2026-12-02T11:33:02.000Z",
  "segnaposti": []
 }
