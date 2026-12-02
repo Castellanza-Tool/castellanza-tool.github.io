@@ -1,0 +1,478 @@
+{
+ "settings": {
+  "titolo": "Lavori sulla rete dell’acqua: la viabilità aggiornata",
+  "introduzione": "Dopo il ponte dell’Immacolata il cantiere di CAP Holding sulla rete idrica comunale si sposta sul ponte di via Piave. Sulla mappa trovate in rosso il tratto di via Piave chiuso al traffico, in blu il percorso consigliato da Busto Arsizio per Marnate e in verde viale Lombardia, da percorrere da e per la via Saronnese.",
+  "situazioni": [
+   {
+    "testo": "Da mercoledì 9 dicembre il cantiere si sposta sul ponte di via Piave: **via Piave sarà chiusa completamente al traffico nel tratto tra corso Matteotti e via Piola.**\n\n- **Residenti e attività di via Piave:** si accede da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto.\n- **Da Marnate per Busto Arsizio:** viale Lombardia fino alla via Saronnese e da lì si prosegue per Busto Arsizio (in verde sulla mappa).\n- **Da Legnano per Marnate:** dalla via Saronnese si percorre viale Lombardia (in verde sulla mappa).\n- **Da Busto Arsizio per Marnate:** via per Olgiate Olona (in blu sulla mappa).\n\nI lavori proseguiranno fino a mercoledì 23 dicembre. **Dal 24 dicembre al 6 gennaio compreso**, per le feste natalizie, il cantiere sarà chiuso e la viabilità tornerà normale in tutte le vie e in tutte le direzioni. **Da giovedì 7 gennaio** i lavori riprenderanno con le stesse chiusure e gli stessi accessi, fino al termine dei lavori."
+   }
+  ],
+  "situazioneOggi": "",
+  "contatti": "",
+  "notaMappa": "Il disegno sulla mappa è indicativo. Fonte cartografica: OpenStreetMap.",
+  "versioneApp": "20261116a",
+  "whatsapp": {
+   "id": "cap-2026-11-25-fino-19-dicembre",
+   "testo": "**FINO A SABATO 19 DICEMBRE CAMBIA LA VIABILITÀ ALL’INCROCIO TRA VIA PIAVE, VIA SEMPIONE, CORSO MATTEOTTI E VIA LUIGI POMINI** per i lavori di CAP Holding sulla rete idrica.\n\nDall’incrocio non si può entrare in via Piave. Da via Luigi Pomini si svolta a destra in corso Matteotti o a sinistra in via Sempione. Da corso Matteotti si prosegue verso Busto Arsizio o si svolta a sinistra in via Luigi Pomini. Da via Sempione si prosegue in corso Matteotti o si svolta a destra in via Luigi Pomini. Per Marnate: via per Olgiate Olona oppure via Costalunga, piazza Castegnate e via Piola."
+  }
+ },
+ "tratti": [
+  {
+   "id": "piave-chiusa-marnate",
+   "nome": "Via Piave chiusa tra corso Matteotti e via Piola",
+   "stato": "in_corso",
+   "legenda": "Via Piave chiusa al traffico",
+   "note": "Da via Piave si può solo svoltare a destra verso Busto Arsizio.",
+   "coords": [
+    [
+     45.614468,
+     8.896563
+    ],
+    [
+     45.614525,
+     8.89656
+    ],
+    [
+     45.614566,
+     8.896573
+    ],
+    [
+     45.614645,
+     8.896662
+    ],
+    [
+     45.615313,
+     8.897654
+    ],
+    [
+     45.615532,
+     8.897933
+    ],
+    [
+     45.615809,
+     8.898239
+    ],
+    [
+     45.615972,
+     8.898437
+    ],
+    [
+     45.616151,
+     8.898691
+    ],
+    [
+     45.616206,
+     8.898767
+    ],
+    [
+     45.616384,
+     8.899017
+    ],
+    [
+     45.616594,
+     8.899319
+    ],
+    [
+     45.616752,
+     8.899547
+    ]
+   ],
+   "spessore": 5
+  }
+ ],
+ "percorsi": [
+  {
+   "id": "percorsi-marnate",
+   "colore": "#1d4ed8",
+   "etichetta": "Da Busto Arsizio per Marnate",
+   "titolo": "Da Busto Arsizio per Marnate",
+   "testo": "Via per Olgiate Olona.",
+   "indicazioni": [],
+   "linee": [
+    [
+     [
+      45.614863,
+      8.893329
+     ],
+     [
+      45.614921,
+      8.893781
+     ],
+     [
+      45.614981,
+      8.894267
+     ],
+     [
+      45.615009,
+      8.894505
+     ],
+     [
+      45.615018,
+      8.894588
+     ],
+     [
+      45.615023,
+      8.894652
+     ],
+     [
+      45.615025,
+      8.894681
+     ],
+     [
+      45.615026,
+      8.894724
+     ],
+     [
+      45.615027,
+      8.894763
+     ],
+     [
+      45.615026,
+      8.894799
+     ],
+     [
+      45.615023,
+      8.894848
+     ],
+     [
+      45.61502,
+      8.894908
+     ],
+     [
+      45.615013,
+      8.894974
+     ],
+     [
+      45.615005,
+      8.895033
+     ],
+     [
+      45.614984,
+      8.895174
+     ],
+     [
+      45.615078,
+      8.895139
+     ],
+     [
+      45.615102,
+      8.895129
+     ],
+     [
+      45.615127,
+      8.895117
+     ],
+     [
+      45.615148,
+      8.895106
+     ],
+     [
+      45.615168,
+      8.895094
+     ],
+     [
+      45.61519,
+      8.89508
+     ],
+     [
+      45.615325,
+      8.894988
+     ],
+     [
+      45.615396,
+      8.894958
+     ],
+     [
+      45.615419,
+      8.894948
+     ],
+     [
+      45.615521,
+      8.894899
+     ],
+     [
+      45.615556,
+      8.894882
+     ],
+     [
+      45.61564,
+      8.894835
+     ],
+     [
+      45.615719,
+      8.894789
+     ],
+     [
+      45.615841,
+      8.894713
+     ],
+     [
+      45.615942,
+      8.894655
+     ],
+     [
+      45.616236,
+      8.894476
+     ],
+     [
+      45.616267,
+      8.894455
+     ],
+     [
+      45.616288,
+      8.89444
+     ],
+     [
+      45.616308,
+      8.894426
+     ],
+     [
+      45.616337,
+      8.894405
+     ],
+     [
+      45.616371,
+      8.894378
+     ],
+     [
+      45.616402,
+      8.894353
+     ],
+     [
+      45.616428,
+      8.894329
+     ],
+     [
+      45.616459,
+      8.8943
+     ],
+     [
+      45.616491,
+      8.894268
+     ],
+     [
+      45.616533,
+      8.894225
+     ],
+     [
+      45.616584,
+      8.89417
+     ],
+     [
+      45.616835,
+      8.893883
+     ],
+     [
+      45.617321,
+      8.893359
+     ]
+    ]
+   ],
+   "offsetLinee": [
+    0
+   ]
+  },
+  {
+   "id": "marnate-lombardia",
+   "colore": "#16a34a",
+   "etichetta": "Viale Lombardia – via Saronnese",
+   "titolo": "Viale Lombardia – via Saronnese",
+   "testo": "Da Marnate per Busto Arsizio e da Legnano per Marnate.",
+   "indicazioni": [],
+   "linee": [
+    [
+     [
+      45.607828,
+      8.911723
+     ],
+     [
+      45.608168,
+      8.911624
+     ],
+     [
+      45.60823,
+      8.911605
+     ],
+     [
+      45.608363,
+      8.91156
+     ],
+     [
+      45.608425,
+      8.911537
+     ],
+     [
+      45.608493,
+      8.911511
+     ],
+     [
+      45.608879,
+      8.911333
+     ],
+     [
+      45.609012,
+      8.911262
+     ],
+     [
+      45.609332,
+      8.911061
+     ],
+     [
+      45.60952,
+      8.910907
+     ],
+     [
+      45.609636,
+      8.91081
+     ],
+     [
+      45.6103,
+      8.910052
+     ],
+     [
+      45.610346,
+      8.91
+     ],
+     [
+      45.610399,
+      8.909943
+     ],
+     [
+      45.610649,
+      8.909664
+     ],
+     [
+      45.611306,
+      8.908874
+     ],
+     [
+      45.611357,
+      8.908811
+     ],
+     [
+      45.611438,
+      8.908692
+     ],
+     [
+      45.612006,
+      8.907863
+     ],
+     [
+      45.612688,
+      8.906867
+     ],
+     [
+      45.612769,
+      8.90675
+     ],
+     [
+      45.612874,
+      8.906626
+     ],
+     [
+      45.61335,
+      8.906067
+     ],
+     [
+      45.613415,
+      8.905993
+     ],
+     [
+      45.613479,
+      8.905915
+     ],
+     [
+      45.613692,
+      8.905674
+     ],
+     [
+      45.614389,
+      8.904886
+     ],
+     [
+      45.614449,
+      8.904804
+     ],
+     [
+      45.615516,
+      8.903552
+     ],
+     [
+      45.615613,
+      8.903438
+     ],
+     [
+      45.615743,
+      8.903292
+     ],
+     [
+      45.615932,
+      8.903079
+     ],
+     [
+      45.616217,
+      8.902771
+     ],
+     [
+      45.616301,
+      8.902677
+     ],
+     [
+      45.616363,
+      8.902608
+     ],
+     [
+      45.616542,
+      8.902408
+     ],
+     [
+      45.616605,
+      8.902337
+     ],
+     [
+      45.61689,
+      8.902019
+     ],
+     [
+      45.617233,
+      8.901635
+     ],
+     [
+      45.617616,
+      8.901207
+     ],
+     [
+      45.617738,
+      8.90107
+     ]
+    ]
+   ],
+   "offsetLinee": [
+    0
+   ]
+  }
+ ],
+ "aggiornamenti": [
+  {
+   "id": "defunti-2026",
+   "data": "2026-10-26T08:09:20.000Z",
+   "titolo": "Dal 30 ottobre al 2 novembre cantiere sospeso e via Sempione riaperta",
+   "testo": "Da venerdì 30 ottobre a lunedì 2 novembre compresi il cantiere è sospeso per la commemorazione dei defunti, così da permettere a tutti di raggiungere il cimitero senza difficoltà. Via Sempione è aperta al traffico in entrambe le direzioni. I lavori riprendono martedì 3 novembre.",
+   "trattoId": "sempione-chiuso-legnano",
+   "tipo": "viabilita",
+   "inEvidenza": true,
+   "evidenzaAl": "2026-11-02"
+  },
+  {
+   "id": "2026-10-16-sempione-legnano",
+   "data": "2026-10-19T05:49:04.000Z",
+   "tipo": "viabilita",
+   "trattoId": "sempione-chiuso-legnano",
+   "inEvidenza": false,
+   "titolo": "Da lunedì 19 ottobre via Sempione chiusa in direzione Legnano da via Sanguinola",
+   "testo": "Da lunedì 19 ottobre via Sempione resta chiusa in direzione Legnano a partire dall’intersezione con via Sanguinola. Chi è diretto a Legnano (o agli ingressi autostradali) deve imboccare viale Don Minzoni. Il transito sul Sempione resta consentito in direzione Busto Arsizio ai veicoli provenienti da Castellanza centro.\n\nAi veicoli provenienti da Busto Arsizio e diretti in Valle Olona è obbligatorio svoltare a sinistra alla rotatoria tra via Sempione e via Morelli di Olgiate Olona. Ai veicoli provenienti da Olgiate Olona da via Morelli e diretti a Legnano è obbligatorio girare a sinistra alla rotatoria e poi subito a destra in via Sanguinola. I veicoli provenienti da via per Olgiate Olona e diretti verso via Sempione saranno obbligati a svoltare a destra in via Sempione – direzione Busto Arsizio."
+  }
+ ],
+ "aggiornatoIl": "2026-12-02T09:39:03.000Z",
+ "segnaposti": []
+}
