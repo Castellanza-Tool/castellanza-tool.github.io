@@ -12,8 +12,8 @@
   "notaMappa": "Il disegno sulla mappa è indicativo. Fonte cartografica: OpenStreetMap.",
   "versioneApp": "20261209a",
   "whatsapp": {
-   "id": "cap-2026-12-09-piave-chiusa",
-   "testo": "**DAL 9 DICEMBRE VIA PIAVE CHIUSA AL TRAFFICO TRA CORSO MATTEOTTI E VIA PIOLA** per i lavori di CAP Holding sul ponte di via Piave. La chiusura durerà fino al 23 dicembre; dal 24 dicembre al 6 gennaio il cantiere si ferma per le feste e la viabilità torna normale. Dal 7 gennaio i lavori riprendono con le stesse chiusure.\n\nResidenti e attività di via Piave possono accedere da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto. Da Marnate per Busto Arsizio e da Legnano per Marnate: viale Lombardia e via Saronnese. Da Busto Arsizio per Marnate: via per Olgiate Olona."
+   "id": "cap-2026-12-09-bus-v215",
+   "testo": "**AUTOBUS V215: DAL 9 AL 23 DICEMBRE CAMBIANO ALCUNE FERMATE** per la chiusura di via Piave dovuta ai lavori di CAP Holding.\n\nSono soppresse le fermate di viale Lombardia 57 e di viale Lombardia angolo via Tevere. Sono attive le fermate provvisorie di viale Lombardia (Scuola Media), corso Matteotti 27 e corso Matteotti di fronte a via Ponchiroli. Per aggiornamenti sulla linea fare riferimento al sito di SACO - Airpullman."
   },
   "riquadroTpl": {
    "titolo": "Trasporto pubblico: autobus linea V215",
@@ -477,7 +477,7 @@
    "testo": "Da lunedì 19 ottobre via Sempione resta chiusa in direzione Legnano a partire dall’intersezione con via Sanguinola. Chi è diretto a Legnano (o agli ingressi autostradali) deve imboccare viale Don Minzoni. Il transito sul Sempione resta consentito in direzione Busto Arsizio ai veicoli provenienti da Castellanza centro.\n\nAi veicoli provenienti da Busto Arsizio e diretti in Valle Olona è obbligatorio svoltare a sinistra alla rotatoria tra via Sempione e via Morelli di Olgiate Olona. Ai veicoli provenienti da Olgiate Olona da via Morelli e diretti a Legnano è obbligatorio girare a sinistra alla rotatoria e poi subito a destra in via Sanguinola. I veicoli provenienti da via per Olgiate Olona e diretti verso via Sempione saranno obbligati a svoltare a destra in via Sempione – direzione Busto Arsizio."
   }
  ],
- "aggiornatoIl": "2026-12-09T09:14:07.000Z",
+ "aggiornatoIl": "2026-12-09T09:14:33.000Z",
  "segnaposti": [
   {
    "coords": [
