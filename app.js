@@ -6,7 +6,7 @@
   var ETICHETTE_TIPO = { viabilita: 'Viabilità', avviso: 'Avviso', urgente: 'Urgente', concluso: 'Concluso' };
   var REFRESH_MS = 60000;
   var FILE_DATI = 'dati.json';
-  var VERSIONE = '20261116a'; // deve coincidere con settings.versioneApp in dati.json e con ?v= in index.html
+  var VERSIONE = '20261209a'; // deve coincidere con settings.versioneApp in dati.json e con ?v= in index.html
 
   var map = L.map('map', { scrollWheelZoom: true }).setView(CENTRO, 15);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -117,6 +117,9 @@
     else { $('presentazione').hidden = true; }
     if (s.situazioneOggi) { $('oggi').hidden = false; $('oggiTesto').innerHTML = paragrafi(s.situazioneOggi); }
     else { $('oggi').hidden = true; }
+    var tpl = s.riquadroTpl && attivo(s.riquadroTpl, oggi) ? s.riquadroTpl : null;
+    if (tpl && tpl.testo) { $('tpl').hidden = false; $('tplTitolo').textContent = tpl.titolo || 'Trasporto pubblico'; $('tplTesto').innerHTML = paragrafi(tpl.testo); }
+    else { $('tpl').hidden = true; }
 
     // Mappa
     livello.clearLayers(); linee = {};
@@ -167,6 +170,14 @@
     var stretta = $('map').clientWidth < 500;
     (d.segnaposti || []).forEach(function (sp) {
       if (!sp.coords) return;
+      if (sp.numero) {
+        L.marker(sp.coords, { keyboard: false, icon: L.divIcon({ className: 'fermata-numero', iconSize: [24, 24], iconAnchor: [12, 12],
+          html: '<span>' + esc(String(sp.numero)) + '</span>' }) })
+          .bindTooltip(esc(sp.testo || ''), { direction: 'top', offset: [0, -12], className: 'etichetta-segnaposto' })
+          .addTo(livello);
+        bounds.push(sp.coords);
+        return;
+      }
       L.marker(sp.coords, { keyboard: false })
         .bindTooltip(esc(sp.testo || ''), { permanent: true, direction: (stretta && sp.direzioneTelefono) || sp.direzione || 'right', offset: (stretta && sp.spostamentoTelefono) || sp.spostamento || [14, -20], className: 'etichetta-segnaposto' })
         .addTo(livello);
@@ -190,6 +201,7 @@
     if (conFrecce) voci.push('<div><span class="lg-freccia">' + SVG_FRECCIA + '</span>Senso di marcia consentito</div>');
     if (d.tratti.some(function (t) { return t.stato === 'concluso'; })) voci.push('<div><span class="lg" style="background:' + COLORI.concluso + '"></span>Lavori conclusi</div>');
     percorsi.forEach(function (p) { voci.push('<div><span class="lg" style="background:' + esc(p.colore) + '"></span>' + esc(p.etichetta || 'Percorso alternativo consigliato') + '</div>'); });
+    if (d.legendaFermate && (d.segnaposti || []).some(function (sp) { return sp.numero; })) voci.push('<div><span class="fermata-numero lg-fermata"><span>1</span></span>' + esc(d.legendaFermate) + '</div>');
     legendaMappa.getContainer().innerHTML = voci.join('');
     var conLinee = bounds.length > 0;
     $('map').style.display = conLinee ? '' : 'none';
