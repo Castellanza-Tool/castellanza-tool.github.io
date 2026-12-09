@@ -117,6 +117,9 @@
     else { $('presentazione').hidden = true; }
     if (s.situazioneOggi) { $('oggi').hidden = false; $('oggiTesto').innerHTML = paragrafi(s.situazioneOggi); }
     else { $('oggi').hidden = true; }
+    var tpl = s.riquadroTpl && attivo(s.riquadroTpl, oggi) ? s.riquadroTpl : null;
+    if (tpl && tpl.testo) { $('tpl').hidden = false; $('tplTitolo').textContent = tpl.titolo || 'Trasporto pubblico'; $('tplTesto').innerHTML = paragrafi(tpl.testo); }
+    else { $('tpl').hidden = true; }
 
     // Mappa
     livello.clearLayers(); linee = {};

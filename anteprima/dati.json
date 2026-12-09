@@ -4,7 +4,7 @@
   "introduzione": "Dopo il ponte dell’Immacolata il cantiere di CAP Holding sulla rete idrica comunale si sposta sul ponte di via Piave. Sulla mappa trovate in rosso il tratto di via Piave chiuso al traffico, in blu il percorso consigliato da Busto Arsizio per Marnate e in verde viale Lombardia, da percorrere da e per la via Saronnese. I cerchi numerati indicano le fermate provvisorie dell’autobus V215.",
   "situazioni": [
    {
-    "testo": "Da mercoledì 9 dicembre il cantiere si sposta sul ponte di via Piave: **via Piave sarà chiusa completamente al traffico nel tratto tra corso Matteotti e via Piola.**\n\n- **Residenti e attività di via Piave:** si accede da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto.\n- **Da Marnate per Busto Arsizio:** viale Lombardia fino alla via Saronnese e da lì si prosegue per Busto Arsizio (in verde sulla mappa).\n- **Da Legnano per Marnate:** dalla via Saronnese si percorre viale Lombardia (in verde sulla mappa).\n- **Da Busto Arsizio per Marnate:** via per Olgiate Olona (in blu sulla mappa).\n\nI lavori proseguiranno fino a mercoledì 23 dicembre. **Dal 24 dicembre al 6 gennaio compreso**, per le feste natalizie, il cantiere sarà chiuso e la viabilità tornerà normale in tutte le vie e in tutte le direzioni. **Da giovedì 7 gennaio** i lavori riprenderanno con le stesse chiusure e gli stessi accessi, fino al termine dei lavori.\n\n**Autobus linea V215.** Dal 9 al 23 dicembre sono soppresse le fermate di viale Lombardia 57 e di viale Lombardia angolo via Tevere. Sono attive le fermate provvisorie, numerate sulla mappa: 1 viale Lombardia (Scuola Media), 2 corso Matteotti 27, 3 corso Matteotti di fronte a Ponchirolli. **Per aggiornamenti sulla linea del Trasporto Pubblico** fare riferimento al sito dell’azienda di trasporti [SACO - Airpullman](https://www.airpullman.com/societa-del-gruppo/saco.html)."
+    "testo": "Da mercoledì 9 dicembre il cantiere si sposta sul ponte di via Piave: **via Piave sarà chiusa completamente al traffico nel tratto tra corso Matteotti e via Piola.**\n\n- **Residenti e attività di via Piave:** si accede da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto.\n- **Da Marnate per Busto Arsizio:** viale Lombardia fino alla via Saronnese e da lì si prosegue per Busto Arsizio (in verde sulla mappa).\n- **Da Legnano per Marnate:** dalla via Saronnese si percorre viale Lombardia (in verde sulla mappa).\n- **Da Busto Arsizio per Marnate:** via per Olgiate Olona (in blu sulla mappa).\n\nI lavori proseguiranno fino a mercoledì 23 dicembre. **Dal 24 dicembre al 6 gennaio compreso**, per le feste natalizie, il cantiere sarà chiuso e la viabilità tornerà normale in tutte le vie e in tutte le direzioni. **Da giovedì 7 gennaio** i lavori riprenderanno con le stesse chiusure e gli stessi accessi, fino al termine dei lavori."
    }
   ],
   "situazioneOggi": "",
@@ -14,6 +14,10 @@
   "whatsapp": {
    "id": "cap-2026-12-09-piave-chiusa",
    "testo": "**DAL 9 DICEMBRE VIA PIAVE CHIUSA AL TRAFFICO TRA CORSO MATTEOTTI E VIA PIOLA** per i lavori di CAP Holding sul ponte di via Piave. La chiusura durerà fino al 23 dicembre; dal 24 dicembre al 6 gennaio il cantiere si ferma per le feste e la viabilità torna normale. Dal 7 gennaio i lavori riprendono con le stesse chiusure.\n\nResidenti e attività di via Piave possono accedere da corso Matteotti svoltando a destra e da via Luigi Pomini proseguendo dritto. Da Marnate per Busto Arsizio e da Legnano per Marnate: viale Lombardia e via Saronnese. Da Busto Arsizio per Marnate: via per Olgiate Olona."
+  },
+  "riquadroTpl": {
+   "titolo": "Trasporto pubblico: autobus linea V215",
+   "testo": "Dal 9 al 23 dicembre sono soppresse le fermate di viale Lombardia 57 e di viale Lombardia angolo via Tevere. Sono attive le fermate provvisorie, numerate sulla mappa: 1 viale Lombardia (Scuola Media), 2 corso Matteotti 27, 3 corso Matteotti di fronte a via Ponchiroli. **Per aggiornamenti sulla linea del Trasporto Pubblico** fare riferimento al sito dell’azienda di trasporti [SACO - Airpullman](https://www.airpullman.com/societa-del-gruppo/saco.html)."
   }
  },
  "tratti": [
@@ -493,11 +497,11 @@
   },
   {
    "coords": [
-    45.614479,
-    8.895923
+    45.614175,
+    8.897135
    ],
    "numero": 3,
-   "testo": "3 – corso Matteotti di fronte a Ponchirolli"
+   "testo": "3 – corso Matteotti di fronte a via Ponchiroli"
   }
  ],
  "legendaFermate": "Fermate provvisorie autobus V215"
